@@ -26,6 +26,7 @@ redirect_from:
 
 # 🔥 News
 
+- *2026.11*: &nbsp;One paper accepted to *Nature*.
 - *2026.10*: &nbsp;Glad to receive NeurIPS 2026 Financial Assistance Award
 - *2026.09*: &nbsp;Two papers accepted to *NeurIPS*-26.
 - *2026.08*: &nbsp;One paper accepted to *EMNLP*-26 Findings.
@@ -94,9 +95,8 @@ redirect_from:
 
 ### AI4S 🧐
 
+- ![citations](https://img.shields.io/badge/Nature-2026-white) [An open structure-guided RNA foundation model for generalizable prediction](https://www.nature.com/articles/s41586-026-11210-2), Heqin Zhu, Ruifeng Li, Ao Chang, Haobin Chen, Feng Zhang, **Fenghe Tang**, Tong Ye, Xin Li, Yunjie Gu, Peng Xiong<sup>$\ast$</sup>, S. Kevin Zhou<sup>$\ast$</sup>. *Nature (Impact factor=56.1)* [**[code]**](https://github.com/heqin-zhu/structRFM) ![GitHub Repo stars](https://img.shields.io/github/stars/heqin-zhu/structRFM)
 - ![citations](https://img.shields.io/badge/Nat Comm.-2025-white) [Deep generalizable prediction of RNA secondary structure via base pair motif energy](https://www.nature.com/articles/s41467-025-60048-1), Heqin Zhu, **Fenghe Tang**, Quan Quan, Ke Chen, Peng Xiong<sup>$\ast$</sup>, S. Kevin Zhou<sup>$\ast$</sup>. *Nature Communications (Impact factor=15.7)* [**[code]**](https://github.com/heqin-zhu/BPfold) ![GitHub Repo stars](https://img.shields.io/github/stars/heqin-zhu/BPfold)
-
-
 
 # 🏅 Honors and Awards
 - **NeurIPS 2026 Financial Assistance Award**, *Neural Information Processing Foundation*, 2026
