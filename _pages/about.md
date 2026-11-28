@@ -164,8 +164,11 @@ Talks:
 
 
 
-<div style="max-width:300px; width:100%; margin-left: 0; text-align: left;">
-	<script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=eqqs58yJ150gpWfX0BkMH7gYYWJTyy5HhJ3BQSP66Vo">
+<div style="max-width: 300px; width: 100%; margin-left: 0; text-align: left;">
+    <script
+        type="text/javascript"
+        id="mmvst_globe"
+        src="https://mapmyvisitors.com/globe.js?d=eqqs58yJ150gpWfX0BkMH7gYYWJTyy5HhJ3BQSP66Vo">
     </script>
 </div>
 
