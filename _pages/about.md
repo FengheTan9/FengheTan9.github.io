@@ -17,7 +17,7 @@ redirect_from:
 
 # 😊About Me
 
-- I am a PhD student at the University of Science and Technology of China [(USTC)](https://en.ustc.edu.cn/) supervised by Prof. [Shaohua Kevin Zhou](https://www.linkedin.com/in/shaohua-kevin-zhou-231a094b/). I focus on *self-supervised learning*, *VLMs*, *foundation model*, and *medical image analysis*. I received my bachelor's and master's degrees from Harbin Institute of Technology [(HIT)](http://www.hit.edu.cn/) in 2021 and 2023, respectively. My master's tutor is Prof. [Jianrui Ding](https://scholar.google.com/citations?user=4TsvOR8AAAAJ&hl=zh-CN).  I have published 30+ papers at Top Conferences and Journals with [![citations](https://img.shields.io/badge/citations-1200+-blue)](https://scholar.google.com/citations?user=x1pODsMAAAAJ)
+- I am a PhD student at the University of Science and Technology of China [(USTC)](https://en.ustc.edu.cn/) supervised by Prof. [S. Kevin Zhou](https://www.linkedin.com/in/shaohua-kevin-zhou-231a094b/). I focus on *self-supervised learning*, *MLLMs*, *foundation model*, and *medical image analysis*. I received my bachelor's and master's degrees from Harbin Institute of Technology [(HIT)](http://www.hit.edu.cn/) in 2021 and 2023, respectively. My master's tutor is Prof. [Jianrui Ding](https://scholar.google.com/citations?user=4TsvOR8AAAAJ&hl=zh-CN).  I have published 30+ papers at Top Conferences and Journals with [![citations](https://img.shields.io/badge/citations-1300+-blue)](https://scholar.google.com/citations?user=x1pODsMAAAAJ)
 - Hobbies: 🎞️🏀🀄🃏🍔
 - **<font color="#cc0000">On the 2026–2027 Job Market | MLLMs, Foundation Models, Healthcare AI</font>** 💪
 - **<font color="#cc0000">Open to collaborations in related research areas~</font>** 🥰🤗
@@ -59,11 +59,11 @@ redirect_from:
 
 ### Self-supervised Learning & Foundation Model 💪
 
-- ![citations](https://img.shields.io/badge/NeurIPS-2026-white) [RadOmni: Advancing Foundation Model for Non-contrast CT with Omni Radiology Knowledge](https://fenghetan9.github.io), **Fenghe Tang**<sup>$\dagger$</sup>, Weiwei Cao<sup>$\dagger$</sup>, Wenxin Ma, Kai Cao, Huanhuan Liu, Ling Zhang, S. Kevin Zhou<sup>$\ast$</sup>, Jianpeng Zhang<sup>$\ast$</sup>.
+- ![citations](https://img.shields.io/badge/NeurIPS-2026-white) [RadOmni: Advancing Foundation Model for Non-contrast CT with Omni Radiology Knowledge](https://openreview.net/pdf?id=poblb4YHlr), **Fenghe Tang**<sup>$\dagger$</sup>, Weiwei Cao<sup>$\dagger$</sup>, Wenxin Ma, Kai Cao, Huanhuan Liu, Ling Zhang, S. Kevin Zhou<sup>$\ast$</sup>, Jianpeng Zhang<sup>$\ast$</sup>.
 
 - ![citations](https://img.shields.io/badge/Medical Image Analysis-2026-white) [Hi-End-MAE: Hierarchical encoder-driven masked autoencoders are stronger vision learners for medical image segmentation](https://www.sciencedirect.com/science/article/abs/pii/S1361841525003160), **Fenghe Tang**, Qingsong Yao, Wenxin Ma, Chenxu Wu, Zihang Jiang<sup>$\ast$</sup>, S. Kevin Zhou<sup>$\ast$</sup>. *Medical Image Analysis. (Impact factor=14.0)*  [**[code]**](https://github.com/FengheTan9/Hi-End-MAE) ![GitHub Repo stars](https://img.shields.io/github/stars/FengheTan9/Hi-End-MAE) 
 
-- ![citations](https://img.shields.io/badge/ICLR-2026-white)  [MedGMAE: Gaussian Masked Autoencoders for Medical Volumetric Representation Learning](https://openreview.net/pdf?id=Z2XIRLv535), Xueming Fu<sup>$\dagger$</sup>, **Fenghe Tang**<sup>$\dagger$</sup>, Rongsheng Wang, Yingtai Li, Lixia Han, Jian Lu, Zihang Jiang<sup>$\ast$</sup>, S Kevin Zhou<sup>$\ast$</sup>. [**[code]**](https://github.com/windrise/MedGMAE) ![GitHub Repo stars](https://img.shields.io/github/stars/windrise/MedGMAE)
+- ![citations](https://img.shields.io/badge/ICLR-2026-white)  [MedGMAE: Gaussian Masked Autoencoders for Medical Volumetric Representation Learning](https://openreview.net/pdf?id=Z2XIRLv535), Xueming Fu<sup>$\dagger$</sup>, **Fenghe Tang**<sup>$\dagger$</sup>, Rongsheng Wang, Yingtai Li, Lixia Han, Jian Lu, Zihang Jiang<sup>$\ast$</sup>, S. Kevin Zhou<sup>$\ast$</sup>. [**[code]**](https://github.com/windrise/MedGMAE) ![GitHub Repo stars](https://img.shields.io/github/stars/windrise/MedGMAE)
 
 - ![citations](https://img.shields.io/badge/Medical Image Analysis-2025-white)  [MambaMIM: Pre-training Mamba with State Space Token-interpolation and its Application to Medical Image Segmentation](https://arxiv.org/pdf/2408.08070.pdf), **Fenghe Tang**<sup>$\dagger$</sup>, Bingkun Nian<sup>$\dagger$</sup>, Yingtai Li<sup>$\dagger$</sup>, Zihang Jiang, Jie Yang, Wei Liu<sup>$\ast$</sup>, S. Kevin Zhou<sup>$\ast$</sup>. *Medical Image Analysis. (Impact factor=11.8)*  [**[code]**](https://github.com/FengheTan9/MambaMIM) ![GitHub Repo stars](https://img.shields.io/github/stars/FengheTan9/MambaMIM)
 
@@ -123,7 +123,7 @@ redirect_from:
 
 - International Conference on Learning Representations (*ICLR*), 2026
 - Neural Information Processing Systems (*NeurIPS*), 2026
-- The IEEE/CVF Conference on Computer Vision and Pattern Recognition (*CVPR*), 2025-2026
+- The IEEE/CVF Conference on Computer Vision and Pattern Recognition (*CVPR*), 2025-2027
 - ACM International Conference on Multimedia (*ACM MM*), 2025-2026
 - European Conference on Computer Vision (*ECCV*), 2026
 - International Conference on Medical Image Computing and Computer-Assisted Intervention (*MICCAI*), 2024-2026
@@ -135,6 +135,8 @@ redirect_from:
 
 - *IEEE Transactions on Pattern Analysis and Machine Intelligence* (*TPAMI*)
 - *Medical Image Analysis* (*MedIA*)
+- *IEEE Transactions on Image Processing (TIP)*
+- *IEEE Transactions on Medical Imaging (TMI)*
 - *Information Fusion* (*INFFUS*)
 - *IEEE Journal of Biomedical and Health Informatics* (*JBHI*)
 - *Expert Systems With Applications* (*ESWA*)
@@ -163,7 +165,7 @@ Talks:
 
 
 <div style="max-width:300px; width:100%; margin-left: 0; text-align: left;">
-  <script type="text/javascript" id="clustrmaps" 
-    src="https://clustrmaps.com/map_v2.js?d=jaOYIPr0TvknXrE-gi6cz5uHkp6qI9mtwrj_B6wtt10&cl=ffffff&w=a">
-  </script>
+	<script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=eqqs58yJ150gpWfX0BkMH7gYYWJTyy5HhJ3BQSP66Vo">
+    </script>
 </div>
+
