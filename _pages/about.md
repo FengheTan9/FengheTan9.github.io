@@ -164,7 +164,7 @@ Talks:
 
 
 
-<div style="max-width: 300px; width: 100%; margin-left: 0; text-align: left; min-height: 220px;">
+<div style="max-width: 150px; width: 100%; margin-left: 0; text-align: left; min-height: 110px;">
     <script
         type="text/javascript"
         id="mmvst_globe"
@@ -172,15 +172,5 @@ Talks:
     </script>
 </div>
 
-```html
-<style>
-    /* Ensure the MapMyVisitors globe is visible after its script initializes. */
-    .mmvst_inner,
-    .mmvst_globe {
-        display: block !important;
-        visibility: visible !important;
-    }
-</style>
-```
 
 
