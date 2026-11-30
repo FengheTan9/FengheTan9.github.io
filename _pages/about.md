@@ -164,13 +164,21 @@ Talks:
 
 
 
-<div style="max-width: 150px; width: 100%; margin-left: 0; text-align: left; min-height: 110px;">
+<div style="
+    width: 100%;
+    max-width: 150px;
+    min-height: 110px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+">
     <script
         type="text/javascript"
         id="mmvst_globe"
         src="https://mapmyvisitors.com/globe.js?d=eqqs58yJ150gpWfX0BkMH7gYYWJTyy5HhJ3BQSP66Vo">
     </script>
 </div>
-
 
 
