@@ -17,7 +17,7 @@ redirect_from:
 
 # 😊About Me
 
-- I am a PhD student at the University of Science and Technology of China [(USTC)](https://en.ustc.edu.cn/) supervised by Prof. [S. Kevin Zhou](https://www.linkedin.com/in/shaohua-kevin-zhou-231a094b/). I focus on *self-supervised learning*, *MLLMs*, *foundation model*, and *medical image analysis*. I received my bachelor's and master's degrees from Harbin Institute of Technology [(HIT)](http://www.hit.edu.cn/) in 2021 and 2023, respectively. My master's tutor is Prof. [Jianrui Ding](https://scholar.google.com/citations?user=4TsvOR8AAAAJ&hl=zh-CN).  I have published 30+ papers at Top Conferences and Journals with [![citations](https://img.shields.io/badge/citations-1300+-blue)](https://scholar.google.com/citations?user=x1pODsMAAAAJ)
+- I am a PhD student at the University of Science and Technology of China [(USTC)](https://en.ustc.edu.cn/) supervised by Prof. [S. Kevin Zhou](https://www.linkedin.com/in/shaohua-kevin-zhou-231a094b/). I focus on *Self-supervised learning*, *MLLMs*, *Foundation model*, and *Medical image analysis*. I received my bachelor's and master's degrees from Harbin Institute of Technology [(HIT)](http://www.hit.edu.cn/) in 2021 and 2023, respectively. My master's tutor is Prof. [Jianrui Ding](https://scholar.google.com/citations?user=4TsvOR8AAAAJ&hl=zh-CN).  I have published 30+ papers at Top Conferences and Journals with [![citations](https://img.shields.io/badge/citations-1300+-blue)](https://scholar.google.com/citations?user=x1pODsMAAAAJ)
 - Hobbies: 🎞️🏀🀄🃏🍔
 - **<font color="#cc0000">On the 2026–2027 Job Market | MLLMs, Foundation Models, Healthcare AI</font>** 💪
 - **<font color="#cc0000">Open to collaborations in related research areas~</font>** 🥰🤗
@@ -26,6 +26,7 @@ redirect_from:
 
 # 🔥 News
 
+- *2026.12*: &nbsp;One paper accepted to *ICLR-27*.
 - *2026.11*: &nbsp;One paper accepted to *Nature*.
 - *2026.10*: &nbsp;Glad to receive NeurIPS 2026 Financial Assistance Award
 - *2026.09*: &nbsp;Two papers accepted to *NeurIPS*-26.
